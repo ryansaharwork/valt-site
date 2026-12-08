@@ -1,7 +1,7 @@
 # valt-site
 
-The public website for **Valt**, an iOS game logging app. It is a handful of
-static HTML files published with GitHub Pages at <https://thevalt.app>.
+The public website for **PolyValt**, an iOS game logging app. It is a handful of
+static HTML files published with GitHub Pages at <https://polyvalt.com>.
 
 There is no build step, no framework, and no JavaScript. What is in this
 repository is exactly what gets served.
